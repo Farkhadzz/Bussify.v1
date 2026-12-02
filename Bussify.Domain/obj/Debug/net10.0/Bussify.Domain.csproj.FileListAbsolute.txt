@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\bin\Debug\net10.0\Bussify.Domain.deps.json
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\bin\Debug\net10.0\Bussify.Domain.dll
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\bin\Debug\net10.0\Bussify.Domain.pdb
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.dll
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\refint\Bussify.Domain.dll
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify.Domain.pdb
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\ref\Bussify.Domain.dll
+C:\Users\user\Desktop\Bussify\Bussify\Bussify.Domain\obj\Debug\net10.0\Bussify..04D185AA.Up2Date

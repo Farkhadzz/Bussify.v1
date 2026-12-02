@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Bussify.API/Bussify.API.csproj" />
+  <Project Path="Bussify.Application/Bussify.Application.csproj" />
+  <Project Path="Bussify.Domain/Bussify.Domain.csproj" />
+  <Project Path="Bussify.Infrastructure/Bussify.Infrastructure.csproj" />
+  <Project Path="Bussify.Tests/Bussify.Tests.csproj" />
+</Solution>

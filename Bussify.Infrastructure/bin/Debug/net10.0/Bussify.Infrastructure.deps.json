@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Bussify.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Bussify.Application": "1.0.0",
+          "Bussify.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Bussify.Infrastructure.dll": {}
+        }
+      },
+      "Bussify.Application/1.0.0": {
+        "dependencies": {
+          "Bussify.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Bussify.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Bussify.Domain/1.0.0": {
+        "runtime": {
+          "Bussify.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bussify.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Bussify.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Bussify.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
